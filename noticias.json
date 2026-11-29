@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:46.231Z",
-  "total": 26,
+  "actualizado": "2026-11-29T07:14:52.530Z",
+  "total": 27,
   "noticias": [
+    {
+      "id": "c03542a3-7282-4243-af75-b07031a7a12a",
+      "slug": "instagram-31a7a12a",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Instagram",
+      "resumen": "Create an account or log in to Instagram - Share what you&#039;re into with the people who get you.",
+      "contenido": "Create an account or log in to Instagram - Share what you&#039;re into with the people who get you.",
+      "imagen": "https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/930826936_18443712454195254_6500252605396992578_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=cdvNH7az-yoQ7kNvwEhxg-P&_nc_oc=AdrrIkQbVuLhMvoPjidzN8ht0hNoI4JD9Sj4hZPWKiTlxSDxtgKLXPYjRgF7IJe_mXk&_nc_zt=23&_nc_ht=scontent-ord5-2.cdninstagram.com&_nc_gid=MXzUyyIzIhA5ZV5Zlcvx6A&_nc_ss=7c70f&_nc_ct=RQosPBUKFQ4AAAA&oh=00_AQXWou2N9KPhFcdydLA1Uq4EWidIVYAv8fgok5ZOymSTXA&oe=6B112CC6",
+      "fuente": "Google Alert - Perú noticias OR política OR economía OR seguridad",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGjEzMDBhNTNkYmM0Y2E3YzM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.instagram.com/reel/DgQL-TLT5LF/&usg=AOvVaw228yQpClLGFB053Y9b3I7H",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/instagram-31a7a12a.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "3a5905ae-22c5-4072-90ef-b3ef4c08154f",
       "slug": "peru-ofrece-a-bolivia-su-infraestructura-portuaria-para-exportar--4c08154f",
