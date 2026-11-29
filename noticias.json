@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:11.057Z",
-  "total": 19,
+  "actualizado": "2026-11-29T07:14:15.624Z",
+  "total": 20,
   "noticias": [
+    {
+      "id": "cd66fc93-5247-4b51-99c7-5ac3df49a96e",
+      "slug": "los-datos-acorralan-a-caputo-la-economia-tambien-cayo-en-octubre--df49a96e",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Los datos acorralan a Caputo: la economía también cayó en octubre - La Voz",
+      "resumen": "Son días difíciles para el ministro de Economía , Luis Caputo, porque los resultados ... Mundial de Fútbol. Caputo ya había sido duramente ...",
+      "contenido": "Son días difíciles para el ministro de Economía , Luis Caputo, porque los resultados ... Mundial de Fútbol. Caputo ya había sido duramente ...",
+      "imagen": "https://drive.google.com/uc?export=download&id=1CnHT0ColLhRuj8Q2zm9CxjKfyFLa2eSS",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.lavoz.com.ar/politica/datos-acorralan-caputo-economia-cayo-octubre_0_HwXQ53QQ9I.html&usg=AOvVaw0-G-coW_mqRMUWdSpTZGb3",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/los-datos-acorralan-a-caputo-la-economia-tambien-cayo-en-octubre--df49a96e.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "ff5c6a63-890c-47d7-86a0-623696d2f8c8",
       "slug": "trump-jugo-al-ajedrez-china-al-go-y-cambio-el-tablero-mundial-96d2f8c8",
