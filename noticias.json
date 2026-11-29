@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:35.977Z",
-  "total": 12,
+  "actualizado": "2026-11-29T07:13:41.141Z",
+  "total": 13,
   "noticias": [
+    {
+      "id": "031a2bf0-7f27-4061-a7f2-113f0a4ef275",
+      "slug": "espana-enfrenta-el-cierre-de-campana-fracturada-en-dos-bloques-tr-0a4ef275",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "España enfrenta el cierre de campaña fracturada en dos bloques tras un debate de alta tensión",
+      "resumen": "Este viernes es el cierre de campaña electoral en España. A dos días de las elecciones del domingo, el panorama...",
+      "contenido": "Este viernes es el cierre de campaña electoral en España. A dos días de las elecciones del domingo, el panorama...",
+      "imagen": "https://media.biobiochile.cl/wp-content/uploads/2026/11/social-7034399-espana-debate-a-cuatro.png",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.biobiochile.cl/noticias/internacional/europa/2026/11/27/espana-enfrenta-el-cierre-de-campana-fracturada-en-dos-bloques-tras-un-debate-de-alta-tension.shtml&usg=AOvVaw3aCZBkCMTjPbEFU_SNAarp",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/espana-enfrenta-el-cierre-de-campana-fracturada-en-dos-bloques-tr-0a4ef275.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "6b87e7c1-be86-4728-b8df-de3692d00be6",
       "slug": "crecen-las-amenazas-de-renunciar-a-la-organizacion-del-mundial-20-92d00be6",
