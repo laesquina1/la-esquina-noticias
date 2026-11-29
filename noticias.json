@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:04.203Z",
-  "total": 6,
+  "actualizado": "2026-11-29T07:13:09.266Z",
+  "total": 7,
   "noticias": [
+    {
+      "id": "7878acde-6020-40ce-b614-26192e364bc5",
+      "slug": "pedro-sanchez-provoca-polemica-en-debate-sobre-el-mundial-2030-2e364bc5",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Pedro Sánchez provoca polémica en debate sobre el Mundial 2030",
+      "resumen": "El presidente del Gobierno, Pedro Sánchez, durante un debate sobre el Mundial 2030, hizo comentarios que provocaron indignación tanto en seguidores de Athletic Bilbao como de FC Barcelona, al descartar al Camp Nou como candidato a la final y al referirse a \"Wanda\" en un contexto que generó controversia.",
+      "contenido": "El presidente del Gobierno, Pedro Sánchez, durante un debate sobre el Mundial 2030, hizo comentarios que provocaron indignación tanto en seguidores de Athletic Bilbao como de FC Barcelona, al descartar al Camp Nou como candidato a la final y al referirse a \"Wanda\" en un contexto que generó controversia.",
+      "imagen": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/11/27/FFDF4841-41C1-4039-971A-416F64AAC48B/pedro-sanchez-lia-debate-mundial-indigna-igual-atleticos-cules_98.jpg?crop=522,294,x0,y27&width=1900&height=1069&optimize=low&format=webply",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.larazon.es/deportes/futbol/pedro-sanchez-lia-debate-mundial-indigna-igual-atleticos-cules_202611276b091f3b50b7057c6d17b348.html&usg=AOvVaw1z4y-2VV3eP1IjxkyAu3Nc",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/pedro-sanchez-provoca-polemica-en-debate-sobre-el-mundial-2030-2e364bc5.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "2f55ab96-7ad9-4317-86e9-15049e2a871f",
       "slug": "union-comercio-emite-comunicado-tras-ataque-armado-a-jugadores-9e2a871f",
