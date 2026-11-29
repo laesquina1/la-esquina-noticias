@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:09.266Z",
-  "total": 7,
+  "actualizado": "2026-11-29T07:13:15.079Z",
+  "total": 8,
   "noticias": [
+    {
+      "id": "09d238b5-1c6e-449b-b491-e50e3055b1c8",
+      "slug": "quien-gano-el-debate-a-cuatro-los-expertos-lo-analizan-me-sorpren-3055b1c8",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "¿Quién ganó el debate a cuatro? Los expertos lo analizan: \"Me sorprendió Ada Colau\"",
+      "resumen": "El campeón mundial de oratoria de oratoria en español ha puntuado a los cuatro líderes políticos tras el debate a cuatro.",
+      "contenido": "El campeón mundial de oratoria de oratoria en español ha puntuado a los cuatro líderes políticos tras el debate a cuatro.",
+      "imagen": "https://fotografias.antena3.com/clipping/cmsimages01/2026/11/27/02AD0D64-228E-4A7D-A03F-540F7B1A9A03/oscar-rodriguez-vivero_97.jpg?crop=191:100&width=1600&height=838&optimize=low&format=webply",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.antena3.com/noticias/espana/oscar-rodriguez-vivero-campeon-mundial-oratoria-analiza-debate-cuatro-que-mas-sorprendio-fue-ada-colau_202611276b093f74f6da642efefc350e.html&usg=AOvVaw2lmHLgFzC9kbW_V93VmPv8",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/quien-gano-el-debate-a-cuatro-los-expertos-lo-analizan-me-sorpren-3055b1c8.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "7878acde-6020-40ce-b614-26192e364bc5",
       "slug": "pedro-sanchez-provoca-polemica-en-debate-sobre-el-mundial-2030-2e364bc5",
