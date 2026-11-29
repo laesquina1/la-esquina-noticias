@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:12:47.676Z",
-  "total": 3,
+  "actualizado": "2026-11-29T07:12:53.837Z",
+  "total": 4,
   "noticias": [
+    {
+      "id": "c8d49b80-f1cf-4ddc-976f-9d6e41476d47",
+      "slug": "vecinos-de-morales-denuncian-que-la-via-quedo-llena-de-huecos-tra-41476d47",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Local",
+      "titular": "Vecinos de Morales denuncian que la vía quedó llena de huecos tras reparación de desagüe",
+      "resumen": "En la zona de Morales, los vecinos alegan que la vía quedó con numerosos huecos después de que EMAPA reparara el desagüe, exigiendo una solución urgente",
+      "contenido": "En la zona de Morales, los vecinos alegan que la vía quedó con numerosos huecos después de que EMAPA reparara el desagüe, exigiendo una solución urgente",
+      "imagen": "https://www.televisiontarapoto.pe/wp-content/uploads/2026/11/morales-vecinos-denuncian-que-emapa-dejo-la-via-llena-de-huecos-tras-reparar-des.webp",
+      "fuente": "Google Alert - Tarapoto OR Morales OR Banda de Shilcayo noticias",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmZlMGU4NjEwODRjMTMxMDY6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.televisiontarapoto.pe/morales-vecinos-denuncian-que-emapa-dejo-la-via-llena-de-huecos-tras-reparar-desague/&usg=AOvVaw1DSSdRrSDB7Xwy6qJNSYLY",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/vecinos-de-morales-denuncian-que-la-via-quedo-llena-de-huecos-tra-41476d47.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "3ee021d7-806e-431c-b801-0bf52390f690",
       "slug": "san-martin-asociaciones-de-la-banda-de-shilcayo-exigen-destrabar--2390f690",
