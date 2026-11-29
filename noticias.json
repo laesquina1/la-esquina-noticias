@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:40.417Z",
-  "total": 25,
+  "actualizado": "2026-11-29T07:14:46.231Z",
+  "total": 26,
   "noticias": [
+    {
+      "id": "3a5905ae-22c5-4072-90ef-b3ef4c08154f",
+      "slug": "peru-ofrece-a-bolivia-su-infraestructura-portuaria-para-exportar--4c08154f",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Perú ofrece a Bolivia su infraestructura portuaria para exportar a Asia",
+      "resumen": "La presidenta de Perú, Keiko Fujimori, ofreció el viernes a su colega boliviano Rodrigo Paz facilidades portuarias para el comercio exterior de Bolivia hacia el mercado del Asia, como parte del proceso de integración entre ambos países.Fujimori y Paz, tras una reunión en el Palacio de Gobierno de L…",
+      "contenido": "La presidenta de Perú, Keiko Fujimori, ofreció el viernes a su colega boliviano Rodrigo Paz facilidades portuarias para el comercio exterior de Bolivia hacia el mercado del Asia, como parte del proceso de integración entre ambos países.Fujimori y Paz, tras una reunión en el Palacio de Gobierno de L…",
+      "imagen": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "fuente": "Google Alert - Perú noticias OR política OR economía OR seguridad",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGjEzMDBhNTNkYmM0Y2E3YzM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://es.tradingview.com/news/reuters.com,2026:newsml_L2N4780OC:0/&usg=AOvVaw2VO11kySYfVemZe_X3doe8",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/peru-ofrece-a-bolivia-su-infraestructura-portuaria-para-exportar--4c08154f.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "1a1e370c-79a4-4682-8d21-590d9b3df281",
       "slug": "tras-elecciones-en-eu-division-entre-los-republicanos-pone-bajo-l-9b3df281",
