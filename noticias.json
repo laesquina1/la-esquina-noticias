@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:15.624Z",
-  "total": 20,
+  "actualizado": "2026-11-29T07:14:20.077Z",
+  "total": 21,
   "noticias": [
+    {
+      "id": "a6a30ad0-e877-4660-aaf2-7933e9934d5d",
+      "slug": "elecciones-del-29n-espana-vivira-jornada-clave-en-medio-de-preocu-e9934d5d",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Elecciones del 29N: España vivirá jornada clave en medio de preocupaciones por corrupción, inmigración y la vivienda",
+      "resumen": "Este domingo 29 de noviembre será una jornada clave para el futuro político de España. La población llega a una elecciones anticipadas en medio de preocupaciones en torno a casos de corrupción, la crisis de vivienda que desató una ola de protestas y el tema de inmigración. Gonzalo Muñoz, analista político, se conecta con nosotros para decirnos lo que hay que saber rumbo a esta fecha. | N+ Univision | Univision",
+      "contenido": "Este domingo 29 de noviembre será una jornada clave para el futuro político de España. La población llega a una elecciones anticipadas en medio de preocupaciones en torno a casos de corrupción, la crisis de vivienda que desató una ola de protestas y el tema de inmigración. Gonzalo Muñoz, analista político, se conecta con nosotros para decirnos lo que hay que saber rumbo a esta fecha. | N+ Univision | Univision",
+      "imagen": "https://www.univision.com/api/image/og/us/noticias/elecciones-del-29n-espana-vivira-jornada-clave-en-medio-de-preocupaciones-por-corrupcion-inmigracion-y-la-vivienda-video",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.univision.com/noticias/elecciones-del-29n-espana-vivira-jornada-clave-en-medio-de-preocupaciones-por-corrupcion-inmigracion-y-la-vivienda-video&usg=AOvVaw0bjboVimm6rEvZNaZsptpT",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/elecciones-del-29n-espana-vivira-jornada-clave-en-medio-de-preocu-e9934d5d.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "cd66fc93-5247-4b51-99c7-5ac3df49a96e",
       "slug": "los-datos-acorralan-a-caputo-la-economia-tambien-cayo-en-octubre--df49a96e",
