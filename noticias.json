@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:12:58.622Z",
-  "total": 5,
+  "actualizado": "2026-11-29T07:13:04.203Z",
+  "total": 6,
   "noticias": [
+    {
+      "id": "2f55ab96-7ad9-4317-86e9-15049e2a871f",
+      "slug": "union-comercio-emite-comunicado-tras-ataque-armado-a-jugadores-9e2a871f",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Regional",
+      "titular": "Unión Comercio emite comunicado tras ataque armado a jugadores",
+      "resumen": "El club de la región San Martín, Unión Comercio, publicó un comunicado en sus redes sociales después de que un ataque armado afectara a sus jugadores, instando a las autoridades a localizar a los responsables.",
+      "contenido": "El club de la región San Martín, Unión Comercio, publicó un comunicado en sus redes sociales después de que un ataque armado afectara a sus jugadores, instando a las autoridades a localizar a los responsables.",
+      "imagen": "https://www.infobae.com/resizer/v2/WQ2D4FQE7ZDURD5RV5AHQMFW3E.jpg?auth=d9d8ddf1fc24aadd0350290d71d5b7433640863cfaca79fd6566650caaeb5cbe&smart=true&width=1024&height=512&quality=85",
+      "fuente": "Google Alert - \"San Martín\" Perú noticias OR actualidad OR emergencia",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmVmZjNmZmM2ZDhjNzYwN2M6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.infobae.com/peru/deportes/2026/11/28/nos-levantaremos-de-este-horrendo-atentado-union-comercio-emitio-firme-comunicado-tras-ataque-armado-de-delincuentes-a-jugadores/&usg=AOvVaw3Od9cXfRqVUyWYVsBXeqDZ",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/union-comercio-emite-comunicado-tras-ataque-armado-a-jugadores-9e2a871f.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "a526a9cf-364d-4e39-af22-d1327c9bdec4",
       "slug": "lima-y-callao-sufren-las-consecuencias-de-la-inseguridad-envivolr-7c9bdec4",
