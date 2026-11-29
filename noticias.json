@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:31.381Z",
-  "total": 11,
+  "actualizado": "2026-11-29T07:13:35.977Z",
+  "total": 12,
   "noticias": [
+    {
+      "id": "6b87e7c1-be86-4728-b8df-de3692d00be6",
+      "slug": "crecen-las-amenazas-de-renunciar-a-la-organizacion-del-mundial-20-92d00be6",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Crecen las amenazas de renunciar a la organización del Mundial 2030 antes de las elecciones españolas | Goal.com México",
+      "resumen": "Amenazas en España de retirarse de la organización del Mundial 2030, prevista junto a Marruecos y Portugal",
+      "contenido": "Amenazas en España de retirarse de la organización del Mundial 2030, prevista junto a Marruecos y Portugal",
+      "imagen": "https://assets.goal.com/images/v3/getty-2306547214/crop/MM5DIOJVGI5DENZYGY5G433XMU5DAORSHEZQ====/GettyImages-2306547214.jpg",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.goal.com/es-mx/noticias/crecen-las-amenazas-de-renunciar-a-la-organizacion-del-mundial-2030-antes-de-las-elecciones-espanolas/blt1367968786b21f9e&usg=AOvVaw3C5Ov6Y3PoKriiCEA2TuC5",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/crecen-las-amenazas-de-renunciar-a-la-organizacion-del-mundial-20-92d00be6.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "d06a60c9-372c-4735-8f2c-2b6887d75654",
       "slug": "el-corredor-seco-de-america-central-se-incluyo-en-la-lista-de-foc-87d75654",
