@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:51.659Z",
-  "total": 15,
+  "actualizado": "2026-11-29T07:13:56.844Z",
+  "total": 16,
   "noticias": [
+    {
+      "id": "179e55fc-a42d-4711-94a2-4c5dcb4a4567",
+      "slug": "el-riesgo-electoral-y-la-incertidumbre-por-el-rumbo-son-las-princ-cb4a4567",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "El riesgo electoral y la incertidumbre por el rumbo son las principales inquietudes del mercado, según un grupo de bancos globales",
+      "resumen": "Martín Castellano, jefe de investigación para América Latina, analizó las tensiones financieras de la última semana y reveló cuál es la visión en Wall Street",
+      "contenido": "Martín Castellano, jefe de investigación para América Latina, analizó las tensiones financieras de la última semana y reveló cuál es la visión en Wall Street",
+      "imagen": "https://www.infobae.com/resizer/v2/HPEYVY3QP5GNXLWUPYP74FUIF4.jpg?auth=f124044b80048f47c4024c46fe421b99090ae43b0b661bf329f36f153cc43d13&smart=true&width=1024&height=512&quality=85",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.infobae.com/economia/2026/11/27/el-riesgo-electoral-y-la-incertidumbre-por-el-rumbo-son-las-principales-inquietudes-del-mercado-segun-un-grupo-de-bancos-globales/&usg=AOvVaw1cP3OXg9fvxFOjZDDjf0Sv",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/el-riesgo-electoral-y-la-incertidumbre-por-el-rumbo-son-las-princ-cb4a4567.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "fd239e4b-ed25-4b51-a814-a4648615d6a6",
       "slug": "milei-recupera-oxigeno-politico-en-el-congreso-tras-una-semana-de-8615d6a6",
