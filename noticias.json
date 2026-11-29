@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:20.077Z",
-  "total": 21,
+  "actualizado": "2026-11-29T07:14:24.892Z",
+  "total": 22,
   "noticias": [
+    {
+      "id": "61861ffa-963a-42eb-89fc-336ceecb6d65",
+      "slug": "la-ue-e-indonesia-aceleran-su-pacto-ante-los-aranceles-de-ee-uu-eecb6d65",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "La UE e Indonesia aceleran su pacto ante los aranceles de EE.UU.",
+      "resumen": "Los aranceles de EE.UU. impulsaron el acuerdo entre la UE e Indonesia, según explicó a &#039;Euronews&#039; el ministro indonesio de Economía, Airlangga Hartarto. Tras una década de negociaciones, el pacto prevé elevar el comercio bilateral un 50% en tres años.",
+      "contenido": "Los aranceles de EE.UU. impulsaron el acuerdo entre la UE e Indonesia, según explicó a &#039;Euronews&#039; el ministro indonesio de Economía, Airlangga Hartarto. Tras una década de negociaciones, el pacto prevé elevar el comercio bilateral un 50% en tres años.",
+      "imagen": "https://images.euronews.com/articles/stories/10/01/10/09/1200x675_cmsv2_512f8166-707a-5d81-8925-97b648ff54b3-10011009.jpg",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://es.euronews.com/2026/11/27/los-aranceles-de-eeuu-acercan-a-ue-e-indonesia-en-su-acuerdo-comercial-dice-el-ministro&usg=AOvVaw3fyZRd8RwDR9ML7zsUqjFf",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/la-ue-e-indonesia-aceleran-su-pacto-ante-los-aranceles-de-ee-uu-eecb6d65.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "a6a30ad0-e877-4660-aaf2-7933e9934d5d",
       "slug": "elecciones-del-29n-espana-vivira-jornada-clave-en-medio-de-preocu-e9934d5d",
