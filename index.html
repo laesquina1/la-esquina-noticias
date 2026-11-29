@@ -427,13 +427,13 @@
 
   <nav>
     <a href="#inicio">INICIO</a>
-    <a href="#noticias">ÚLTIMAS NOTICIAS</a>
-    <a href="#noticias">TARAPOTO</a>
-    <a href="#noticias">SAN MARTÍN</a>
-    <a href="#noticias">PERÚ</a>
-    <a href="#noticias">INTERNACIONAL</a>
-    <a href="#noticias">DEPORTES</a>
-    <a href="#noticias">GAMING</a>
+    <a href="#noticias" data-categoria="">ÚLTIMAS NOTICIAS</a>
+    <a href="#noticias" data-categoria="Tarapoto">TARAPOTO</a>
+    <a href="#noticias" data-categoria="San Martín">SAN MARTÍN</a>
+    <a href="#noticias" data-categoria="Perú">PERÚ</a>
+    <a href="#noticias" data-categoria="Internacional">INTERNACIONAL</a>
+    <a href="#noticias" data-categoria="Deportes">DEPORTES</a>
+    <a href="#noticias" data-categoria="Gaming">GAMING</a>
   </nav>
 
   <main id="inicio">
@@ -492,92 +492,89 @@
   </footer>
 
   <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-    /*
-      CONEXIÓN CON GOOGLE SHEETS:
-      Se integrará en el siguiente paso.
-      Por ahora, la portada utiliza una lista vacía.
-    */
-
-    const noticias = [];
-
+    // El índice público se genera desde Apps Script y se almacena en el repositorio.
+    const URL_NOTICIAS = "https://raw.githubusercontent.com/laesquina1/la-esquina-noticias/main/noticias.json";
+    let noticias = [];
+    let categoriaActiva = "";
     const lista = document.getElementById("news-list");
     const buscador = document.getElementById("search");
 
     function escaparHTML(valor) {
       return String(valor ?? "").replace(/[&<>"']/g, caracter => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#39;"
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
       })[caracter]);
     }
 
-    function mostrarNoticias(filtro = "") {
-      const termino = filtro.toLowerCase().trim();
-
+    function mostrarNoticias() {
+      const termino = buscador.value.toLowerCase().trim();
       const filtradas = noticias.filter(n => {
-        const titular = (n.titular || "").toLowerCase();
-        const resumen = (n.resumen || "").toLowerCase();
-
-        return titular.includes(termino) ||
-               resumen.includes(termino);
+        const texto = [n.titular, n.resumen, n.categoria].join(" ").toLowerCase();
+        const coincideTexto = texto.includes(termino);
+        const coincideCategoria = !categoriaActiva ||
+          String(n.categoria || "").toLowerCase() === categoriaActiva.toLowerCase();
+        return coincideTexto && coincideCategoria;
       });
 
-      document.getElementById("news-count").textContent =
-        filtradas.length + " noticias";
+      document.getElementById("news-count").textContent = filtradas.length + " noticias";
 
       if (!filtradas.length) {
-        lista.innerHTML = `
-          <div class="empty">
-            <strong>Próximamente, nuestras noticias.</strong>
-            Estamos preparando la conexión automática del portal
-            informativo de LA ESQUINA.
-          </div>
-        `;
+        lista.innerHTML = `<div class="empty">
+          <strong>${noticias.length ? "No encontramos noticias." : "Próximamente, nuestras noticias."}</strong>
+          ${noticias.length ? "Prueba con otra búsqueda o categoría." : "Estamos preparando la actualidad de LA ESQUINA."}
+        </div>`;
         return;
       }
 
       lista.innerHTML = filtradas.map(n => {
         const imagen = n.imagen
-          ? `<img class="news-image"
-                  src="${escaparHTML(n.imagen)}"
-                  alt="${escaparHTML(n.titular)}"
-                  loading="lazy">`
+          ? `<img class="news-image" src="${escaparHTML(n.imagen)}"
+                 alt="${escaparHTML(n.titular)}" loading="lazy">`
           : "";
-
-        const enlace = n.enlace
-          ? `<a class="read-more"
-                href="${escaparHTML(n.enlace)}"
-                target="_blank"
-                rel="noopener noreferrer">Leer más →</a>`
+        const enlace = n.urlWeb
+          ? `<a class="read-more" href="${escaparHTML(n.urlWeb)}">Leer más →</a>`
           : "";
-
-        return `
-          <article class="news-card">
-            ${imagen}
-            <div class="news-content">
-              <span class="category">
-                ${escaparHTML(n.categoria || "Actualidad")}
-              </span>
-              <h3>${escaparHTML(n.titular)}</h3>
-              <p>${escaparHTML(n.resumen || "")}</p>
-              <time>${escaparHTML(n.fecha || "")}</time>
-              ${enlace}
-            </div>
-          </article>
-        `;
+        return `<article class="news-card">
+          ${imagen}
+          <div class="news-content">
+            <span class="category">${escaparHTML(n.categoria || "Actualidad")}</span>
+            <h3>${escaparHTML(n.titular)}</h3>
+            <p>${escaparHTML(n.resumen || "")}</p>
+            <time>${escaparHTML(n.fecha || "")}</time>
+            ${enlace}
+          </div>
+        </article>`;
       }).join("");
     }
 
-    buscador.addEventListener("input", evento => {
-      mostrarNoticias(evento.target.value);
+    async function cargarNoticias() {
+      try {
+        const respuesta = await fetch(URL_NOTICIAS + "?v=" + Date.now(), {cache:"no-store"});
+        if (!respuesta.ok) throw new Error("HTTP " + respuesta.status);
+        const datos = await respuesta.json();
+        noticias = Array.isArray(datos) ? datos : (datos.noticias || []);
+        noticias = noticias.filter(n => n && n.estado !== "BORRADOR");
+        mostrarNoticias();
+      } catch (error) {
+        console.error("No se pudo cargar noticias.json:", error);
+        lista.innerHTML = `<div class="empty">
+          <strong>No se pudieron cargar las noticias.</strong>
+          Estamos intentando conectar con el servidor de LA ESQUINA.
+        </div>`;
+        document.getElementById("news-count").textContent = "Conexión pendiente";
+      }
+    }
+
+    buscador.addEventListener("input", mostrarNoticias);
+    document.querySelectorAll("nav a[data-categoria]").forEach(enlace => {
+      enlace.addEventListener("click", () => {
+        categoriaActiva = enlace.dataset.categoria || "";
+        mostrarNoticias();
+      });
     });
 
-    mostrarNoticias();
+    cargarNoticias();
   </script>
 
 </body>
