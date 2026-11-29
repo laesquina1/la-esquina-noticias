@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:20.945Z",
-  "total": 9,
+  "actualizado": "2026-11-29T07:13:25.842Z",
+  "total": 10,
   "noticias": [
+    {
+      "id": "d080d502-5988-4a66-baa7-9cefadf3e77d",
+      "slug": "tvper-xfa-noticias-adf3e77d",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "TVPer&#xfa; Noticias",
+      "resumen": "&#x1f30e; El contexto pol&#xed;tico internacional con un an&#xe1;lisis agudo e inteligente de destacados internacionalistas. \"Geomundo\", bajo la conducci&#xf3;n de Paola Pejov&#xe9;s. &#x1f4f2; Sigue la transmisi&#xf3;n EN VIVO por...",
+      "contenido": "&#x1f30e; El contexto pol&#xed;tico internacional con un an&#xe1;lisis agudo e inteligente de destacados internacionalistas. \"Geomundo\", bajo la conducci&#xf3;n de Paola Pejov&#xe9;s. &#x1f4f2; Sigue la transmisi&#xf3;n EN VIVO por...",
+      "imagen": "https://external-atl3-1.xx.fbcdn.net/emg1/v/t13/14500005166743126773?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F1YtYP8G7I7Q%2Fhqdefault.jpg%3Fv%3D6b0a135f&fb_obo=1&utld=ytimg.com&dfr=1&_nc_sid=867500&_nc_ht=external-atl3-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=zxRD71wd6KnxUReQ-zYeQA&_nc_zt=3&_nc_enc=Uy7BwVsBOpn6sAC3dWdoMkgoFX5wp8BtxbbLJ2I3pQ0HA_TFfWtnYQhIdkaUOaLyGFMVMQaWRXO9SYW2&oh=06_Q3_FAR76y-w51gwzNLuhOx85S38Tb9ET_40Yr6JO8JnhUhwA&oe=6B0D79F1",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.facebook.com/noticias.tvperu/posts/el-contexto-pol%25C3%25ADtico-internacional-con-un-an%25C3%25A1lisis-agudo-e-inteligente-de-destac/1661258652712790/&usg=AOvVaw14TTlLym2iEvrgjhphlhxM",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/tvper-xfa-noticias-adf3e77d.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "cfd15ab6-5e86-40df-be24-ac16ad76f243",
       "slug": "onu-insta-a-costa-rica-a-reconsiderar-la-denegacion-de-entrada-a--ad76f243",
