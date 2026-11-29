@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:12:41.366Z",
-  "total": 2,
+  "actualizado": "2026-11-29T07:12:47.676Z",
+  "total": 3,
   "noticias": [
+    {
+      "id": "3ee021d7-806e-431c-b801-0bf52390f690",
+      "slug": "san-martin-asociaciones-de-la-banda-de-shilcayo-exigen-destrabar--2390f690",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Local",
+      "titular": "San Martín: Asociaciones de La Banda de Shilcayo exigen destrabar proyecto de agua y desagüe - Televisión Tarapoto",
+      "resumen": "El Frente de Defensa de las 13 asociaciones de vivienda exigió respeto a su derecho al agua potable y pidió destrabar el proyecto de agua y desagüe, que enfrenta dificultades por desacuerdos sobre la captación en Bello Horizonte.",
+      "contenido": "El Frente de Defensa de las 13 asociaciones de vivienda exigió respeto a su derecho al agua potable y pidió destrabar el proyecto de agua y desagüe, que enfrenta dificultades por desacuerdos sobre la captación en Bello Horizonte.",
+      "imagen": "https://www.televisiontarapoto.pe/wp-content/uploads/2026/11/san-martin-asociaciones-de-la-banda-de-shilcayo-exigen-destrabar-proyecto-de-agu.webp",
+      "fuente": "Google Alert - Tarapoto OR Morales OR Banda de Shilcayo noticias",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmZlMGU4NjEwODRjMTMxMDY6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.televisiontarapoto.pe/san-martin-asociaciones-de-la-banda-de-shilcayo-exigen-destrabar-proyecto-de-agua-y-desague/&usg=AOvVaw2x_uS5_FMtcmedECxwx55T",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/san-martin-asociaciones-de-la-banda-de-shilcayo-exigen-destrabar--2390f690.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "cecf4e49-caa6-474b-b33b-6cdb5c08474d",
       "slug": "operativo-de-la-fiscalia-de-prevencion-del-delito-en-morales-tara-5c08474d",
