@@ -4,211 +4,425 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="LA ESQUINA, medio digital independiente de Tarapoto. Noticias locales, regionales, nacionales e internacionales.">
-  <meta name="theme-color" content="#101827">
+
   <title>LA ESQUINA | Medio Digital</title>
+  <meta name="description" content="LA ESQUINA, medio digital independiente de Tarapoto. Noticias, actualidad, reportajes y nuestra gente.">
+
+  <meta name="theme-color" content="#080808">
+  <link rel="icon" type="image/jpeg" href="logo-la-esquina.jpg">
+
   <style>
     :root {
-      --dark: #101827;
-      --darker: #0a101b;
-      --orange: #f28b24;
-      --white: #fff;
-      --muted: #aab3c1;
-      --line: #263244;
-      --surface: #172234;
+      --black: #080808;
+      --dark: #111111;
+      --orange: #ff6500;
+      --white: #ffffff;
+      --gray: #a7a7a7;
+      --light: #f4f4f4;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      background: #f4f5f7;
-      color: #182230;
+      background: var(--light);
+      color: #181818;
       font-family: Arial, Helvetica, sans-serif;
       line-height: 1.5;
     }
-    a { color: inherit; text-decoration: none; }
-    .topbar {
-      background: var(--darker);
-      color: #fff;
-      padding: 8px 5%;
-      font-size: 12px;
-      display: flex;
-      justify-content: space-between;
-      gap: 15px;
+
+    a {
+      text-decoration: none;
+      color: inherit;
     }
-    header {
-      background: var(--dark);
-      color: #fff;
-      padding: 22px 5%;
+
+    /* BARRA SUPERIOR */
+
+    .topbar {
+      background: #000;
+      color: #ddd;
+      padding: 8px 5%;
       display: flex;
       justify-content: space-between;
       align-items: center;
+      font-size: 11px;
+      letter-spacing: 1px;
+      border-bottom: 1px solid #252525;
+    }
+
+    .topbar strong {
+      color: var(--orange);
+    }
+
+    /* CABECERA Y LOGO */
+
+    header {
+      background: var(--black);
+      padding: 16px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
       gap: 20px;
     }
-    .brand h1 {
-      font-size: clamp(28px, 4vw, 42px);
-      letter-spacing: 2px;
-      line-height: 1;
-    }
-    .brand h1 span { color: var(--orange); }
-    .brand p {
-      color: var(--muted);
-      font-size: 11px;
-      letter-spacing: 2px;
-      margin-top: 7px;
-    }
-    .header-label {
-      color: var(--orange);
-      font-size: 12px;
-      font-weight: bold;
-      letter-spacing: 1px;
-    }
-    nav {
-      background: #fff;
-      padding: 0 5%;
-      display: flex;
-      overflow-x: auto;
-      border-bottom: 3px solid var(--orange);
-    }
-    nav a {
-      padding: 15px 17px;
-      white-space: nowrap;
-      font-size: 13px;
-      font-weight: bold;
-    }
-    nav a:hover { color: #d76e0d; }
-    .container { width: 90%; max-width: 1200px; margin: 30px auto; }
-    .section-heading {
+
+    .brand {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
-      border-left: 5px solid var(--orange);
-      padding-left: 12px;
+      min-width: 0;
     }
-    .section-heading h2 { font-size: 21px; }
-    .section-heading span { color: #758093; font-size: 12px; }
-    .hero {
-      display: grid;
-      grid-template-columns: 1.7fr 1fr;
-      gap: 18px;
-      margin-bottom: 38px;
+
+    .brand img {
+      width: 260px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
     }
-    .hero-main, .hero-side {
-      background: var(--dark);
-      color: #fff;
-      border-radius: 7px;
+
+    .header-info {
+      color: white;
+      text-align: right;
+      font-size: 12px;
+      letter-spacing: 1px;
+    }
+
+    .header-info strong {
+      color: var(--orange);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    /* MENÚ */
+
+    nav {
+      background: #151515;
+      display: flex;
+      align-items: center;
+      padding: 0 5%;
+      overflow-x: auto;
+      white-space: nowrap;
+      border-top: 1px solid #282828;
+      border-bottom: 3px solid var(--orange);
+      scrollbar-width: thin;
+    }
+
+    nav a {
+      color: white;
+      padding: 15px 17px;
+      font-size: 12px;
+      font-weight: bold;
+      transition: .2s;
+    }
+
+    nav a:hover {
+      color: var(--orange);
+      background: #222;
+    }
+
+    /* PORTADA OFICIAL */
+
+    .cover {
+      width: 100%;
+      background: #000;
       overflow: hidden;
     }
-    .hero-main {
-      min-height: 340px;
+
+    .cover img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 650px;
+      object-fit: contain;
+      margin: auto;
+    }
+
+    /* PRESENTACIÓN */
+
+    .intro {
+      background: var(--black);
+      color: white;
+      text-align: center;
+      padding: 27px 5%;
+      border-bottom: 4px solid var(--orange);
+    }
+
+    .intro h2 {
+      font-size: clamp(20px, 3vw, 29px);
+      margin-bottom: 7px;
+    }
+
+    .intro h2 span {
+      color: var(--orange);
+    }
+
+    .intro p {
+      color: #c5c5c5;
+      font-size: 13px;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    /* CONTENIDO */
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 35px auto;
+    }
+
+    .section-heading {
       display: flex;
-      align-items: end;
-      padding: 28px;
-      background: linear-gradient(transparent, #101827), #344257;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      border-left: 5px solid var(--orange);
+      padding-left: 13px;
     }
-    .hero-main h2 { font-size: clamp(23px, 3vw, 36px); }
-    .hero-side {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 25px;
-      background: var(--surface);
+
+    .section-heading h2 {
+      font-size: 22px;
+      color: #171717;
     }
-    .hero-side p { color: var(--muted); margin-top: 10px; font-size: 14px; }
-    .tag {
-      display: inline-block;
-      background: var(--orange);
-      color: #101827;
-      padding: 4px 9px;
-      font-size: 10px;
-      font-weight: bold;
-      margin-bottom: 13px;
-      border-radius: 2px;
+
+    .section-heading span {
+      color: #777;
+      font-size: 12px;
     }
+
+    .tools {
+      margin-bottom: 20px;
+    }
+
+    .search {
+      width: 100%;
+      max-width: 380px;
+      padding: 12px 15px;
+      border: 1px solid #d4d4d4;
+      border-radius: 4px;
+      font-size: 13px;
+      outline: none;
+    }
+
+    .search:focus {
+      border-color: var(--orange);
+    }
+
+    /* TARJETAS DE NOTICIAS */
+
     .news-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 22px;
     }
+
     .news-card {
-      background: #fff;
-      border-radius: 6px;
+      background: white;
+      border-radius: 5px;
       overflow: hidden;
-      border: 1px solid #e5e7eb;
-      transition: transform .2s;
+      border: 1px solid #e5e5e5;
+      transition: transform .2s, box-shadow .2s;
     }
-    .news-card:hover { transform: translateY(-3px); }
+
+    .news-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 7px 20px rgba(0,0,0,.08);
+    }
+
     .news-image {
       width: 100%;
-      height: 185px;
-      background: #dce1e8;
+      height: 190px;
       object-fit: cover;
       display: block;
+      background: #ddd;
     }
-    .news-content { padding: 17px; }
-    .news-content .category {
-      color: #d87816;
+
+    .news-content {
+      padding: 17px;
+    }
+
+    .category {
+      display: inline-block;
+      color: #e65b00;
       font-size: 10px;
       font-weight: bold;
       text-transform: uppercase;
+      letter-spacing: .7px;
     }
-    .news-content h3 { font-size: 17px; margin: 7px 0; line-height: 1.35; }
-    .news-content p { font-size: 13px; color: #687386; }
-    .news-content time { font-size: 11px; color: #929baa; display: block; margin-top: 12px; }
-    .empty {
-      grid-column: 1 / -1;
-      padding: 45px 20px;
-      text-align: center;
-      background: white;
-      border-radius: 7px;
-      color: #758093;
+
+    .news-content h3 {
+      font-size: 17px;
+      line-height: 1.35;
+      margin: 8px 0;
     }
-    .empty strong { color: var(--dark); display: block; font-size: 18px; margin-bottom: 7px; }
-    .loading { text-align: center; padding: 35px; color: #758093; }
-    .search {
-      width: 100%;
-      max-width: 320px;
-      padding: 11px 14px;
-      border: 1px solid #d8dce3;
-      border-radius: 5px;
+
+    .news-content p {
+      color: #666;
       font-size: 13px;
     }
-    .tools { display: flex; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
-    footer {
-      background: var(--dark);
-      color: #fff;
-      padding: 35px 5%;
-      margin-top: 55px;
+
+    .news-content time {
+      display: block;
+      color: #999;
+      font-size: 11px;
+      margin-top: 13px;
+    }
+
+    .read-more {
+      display: inline-block;
+      margin-top: 12px;
+      color: #e65b00;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .empty {
+      grid-column: 1 / -1;
+      background: white;
+      border: 1px solid #e5e5e5;
+      padding: 45px 20px;
       text-align: center;
+      border-radius: 5px;
+      color: #777;
     }
-    footer p { color: var(--muted); font-size: 12px; margin-top: 9px; }
-    @media(max-width: 750px) {
-      .hero { grid-template-columns: 1fr; }
-      .hero-main { min-height: 260px; }
-      .news-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
-      .news-image { height: 135px; }
-      .news-content { padding: 12px; }
-      .news-content h3 { font-size: 15px; }
-      header { align-items: flex-start; flex-direction: column; }
+
+    .empty strong {
+      display: block;
+      color: #171717;
+      font-size: 19px;
+      margin-bottom: 8px;
     }
-    @media(max-width: 450px) {
-      .news-grid { grid-template-columns: 1fr; }
-      .news-image { height: 190px; }
-      .topbar { font-size: 10px; }
+
+    .loading {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 35px;
+      color: #777;
+    }
+
+    /* PIE DE PÁGINA */
+
+    footer {
+      background: #050505;
+      color: white;
+      padding: 35px 5%;
+      text-align: center;
+      border-top: 4px solid var(--orange);
+    }
+
+    footer img {
+      width: 210px;
+      max-width: 80%;
+      height: auto;
+      margin-bottom: 12px;
+    }
+
+    footer p {
+      color: #aaa;
+      font-size: 12px;
+      margin-top: 7px;
+    }
+
+    footer .copyright {
+      margin-top: 20px;
+      color: #777;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 750px) {
+      header {
+        justify-content: center;
+      }
+
+      .brand img {
+        width: 230px;
+      }
+
+      .header-info {
+        display: none;
+      }
+
+      .news-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+      }
+
+      .news-image {
+        height: 145px;
+      }
+
+      .news-content {
+        padding: 12px;
+      }
+
+      .news-content h3 {
+        font-size: 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .topbar {
+        font-size: 9px;
+        padding: 8px 3%;
+      }
+
+      .brand img {
+        width: 210px;
+      }
+
+      nav {
+        padding: 0 2%;
+      }
+
+      nav a {
+        padding: 13px 12px;
+        font-size: 11px;
+      }
+
+      .container {
+        width: 94%;
+        margin: 25px auto;
+      }
+
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .news-image {
+        height: 200px;
+      }
+
+      .section-heading h2 {
+        font-size: 19px;
+      }
     }
   </style>
 </head>
+
 <body>
+
   <div class="topbar">
     <span>TARAPOTO – SAN MARTÍN – PERÚ</span>
-    <span>INFORMACIÓN QUE NOS CONECTA</span>
+    <span><strong>LA ESQUINA</strong> | MEDIO DIGITAL</span>
   </div>
 
   <header>
-    <div class="brand">
-      <h1>LA <span>ESQUINA</span></h1>
-      <p>MEDIO DIGITAL INDEPENDIENTE</p>
+    <a class="brand" href="#inicio" aria-label="LA ESQUINA - Inicio">
+      <img src="logo-la-esquina.jpg" alt="Logo oficial de LA ESQUINA">
+    </a>
+
+    <div class="header-info">
+      <strong>MEDIO DIGITAL INDEPENDIENTE</strong>
+      INFORMACIÓN QUE NOS UNE
     </div>
-    <div class="header-label">NOTICIAS · ACTUALIDAD · INFORMACIÓN</div>
   </header>
 
   <nav>
@@ -222,57 +436,96 @@
     <a href="#noticias">GAMING</a>
   </nav>
 
-  <main class="container" id="inicio">
-    <section class="hero">
-      <div class="hero-main">
-        <div>
-          <span class="tag">LA ESQUINA</span>
-          <h2>Las noticias que importan, cerca de ti.</h2>
-          <p>Información de Tarapoto, San Martín y el mundo.</p>
-        </div>
-      </div>
-      <div class="hero-side">
-        <span class="tag">NUESTRO COMPROMISO</span>
-        <h2>Informar con responsabilidad.</h2>
-        <p>Somos un medio digital independiente. Acercamos la actualidad a nuestra comunidad con información clara y directa.</p>
-      </div>
+  <main id="inicio">
+
+    <section class="cover">
+      <img
+        src="portada-la-esquina.jpg"
+        alt="LA ESQUINA - Información que nos une"
+        fetchpriority="high">
     </section>
 
-    <section id="noticias">
+    <section class="intro">
+      <h2>Bienvenidos a <span>LA ESQUINA</span></h2>
+      <p>
+        Noticias, actualidad, reportajes y nuestra gente.
+        Informamos desde Tarapoto para nuestra comunidad y el mundo.
+      </p>
+    </section>
+
+    <div class="container" id="noticias">
+
       <div class="section-heading">
         <h2>Últimas noticias</h2>
         <span id="news-count">Actualidad</span>
       </div>
+
       <div class="tools">
-        <input class="search" type="search" id="search" placeholder="Buscar noticias...">
+        <input
+          class="search"
+          type="search"
+          id="search"
+          placeholder="Buscar noticias..."
+          aria-label="Buscar noticias">
       </div>
+
       <div id="news-list" class="news-grid">
-        <div class="loading">Preparando nuestro portal de noticias...</div>
+        <div class="loading">
+          Preparando nuestro portal de noticias...
+        </div>
       </div>
-    </section>
+
+    </div>
+
   </main>
 
   <footer>
-    <h2>LA <span style="color:var(--orange)">ESQUINA</span></h2>
+    <img src="logo-la-esquina.jpg" alt="LA ESQUINA">
+
     <p>Medio Digital Independiente</p>
     <p>Tarapoto – San Martín – Perú</p>
-    <p>© <span id="year"></span> LA ESQUINA. Todos los derechos reservados.</p>
+    <p>Noticias · Actualidad · Reportajes · Nuestra Gente</p>
+
+    <p class="copyright">
+      © <span id="year"></span> LA ESQUINA. Todos los derechos reservados.
+    </p>
   </footer>
 
   <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
 
-    // La conexión con Google Sheets se integrará en el siguiente paso.
+    /*
+      CONEXIÓN CON GOOGLE SHEETS:
+      Se integrará en el siguiente paso.
+      Por ahora, la portada utiliza una lista vacía.
+    */
+
     const noticias = [];
 
     const lista = document.getElementById("news-list");
     const buscador = document.getElementById("search");
 
+    function escaparHTML(valor) {
+      return String(valor ?? "").replace(/[&<>"']/g, caracter => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      })[caracter]);
+    }
+
     function mostrarNoticias(filtro = "") {
-      const filtradas = noticias.filter(n =>
-        (n.titular || "").toLowerCase().includes(filtro.toLowerCase()) ||
-        (n.resumen || "").toLowerCase().includes(filtro.toLowerCase())
-      );
+      const termino = filtro.toLowerCase().trim();
+
+      const filtradas = noticias.filter(n => {
+        const titular = (n.titular || "").toLowerCase();
+        const resumen = (n.resumen || "").toLowerCase();
+
+        return titular.includes(termino) ||
+               resumen.includes(termino);
+      });
 
       document.getElementById("news-count").textContent =
         filtradas.length + " noticias";
@@ -281,27 +534,51 @@
         lista.innerHTML = `
           <div class="empty">
             <strong>Próximamente, nuestras noticias.</strong>
-            Estamos preparando la conexión con el sistema informativo de LA ESQUINA.
-          </div>`;
+            Estamos preparando la conexión automática del portal
+            informativo de LA ESQUINA.
+          </div>
+        `;
         return;
       }
 
-      lista.innerHTML = filtradas.map(n => `
-        <article class="news-card">
-          ${n.imagen ? `<img class="news-image" src="${n.imagen}" alt="" loading="lazy">` : ""}
-          <div class="news-content">
-            <span class="category">${n.categoria || "Actualidad"}</span>
-            <h3>${n.titular || ""}</h3>
-            <p>${n.resumen || ""}</p>
-            <time>${n.fecha || ""}</time>
-            ${n.enlace ? `<p><a href="${n.enlace}" target="_blank" rel="noopener">Leer fuente original</a></p>` : ""}
-          </div>
-        </article>
-      `).join("");
+      lista.innerHTML = filtradas.map(n => {
+        const imagen = n.imagen
+          ? `<img class="news-image"
+                  src="${escaparHTML(n.imagen)}"
+                  alt="${escaparHTML(n.titular)}"
+                  loading="lazy">`
+          : "";
+
+        const enlace = n.enlace
+          ? `<a class="read-more"
+                href="${escaparHTML(n.enlace)}"
+                target="_blank"
+                rel="noopener noreferrer">Leer más →</a>`
+          : "";
+
+        return `
+          <article class="news-card">
+            ${imagen}
+            <div class="news-content">
+              <span class="category">
+                ${escaparHTML(n.categoria || "Actualidad")}
+              </span>
+              <h3>${escaparHTML(n.titular)}</h3>
+              <p>${escaparHTML(n.resumen || "")}</p>
+              <time>${escaparHTML(n.fecha || "")}</time>
+              ${enlace}
+            </div>
+          </article>
+        `;
+      }).join("");
     }
 
-    buscador.addEventListener("input", e => mostrarNoticias(e.target.value));
+    buscador.addEventListener("input", evento => {
+      mostrarNoticias(evento.target.value);
+    });
+
     mostrarNoticias();
   </script>
+
 </body>
 </html>
