@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:01.477Z",
-  "total": 17,
+  "actualizado": "2026-11-29T07:14:06.824Z",
+  "total": 18,
   "noticias": [
+    {
+      "id": "4fc43a07-c7ab-4ad1-9bd6-59916adda006",
+      "slug": "china-y-su-nuevo-papel-en-el-comercio-internacional-tras-la-omc-6adda006",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "China y su nuevo papel en el comercio internacional tras la OMC",
+      "resumen": "Desde su ingreso a la OMC en 2001, China transformó su economía exportadora de manufactura de bajo costo a una estrategia más orientada a la geopolítica del comercio internacional.",
+      "contenido": "Desde su ingreso a la OMC en 2001, China transformó su economía exportadora de manufactura de bajo costo a una estrategia más orientada a la geopolítica del comercio internacional.",
+      "imagen": "https://uchile.cl/dam/jcr:fc52ced4-24c1-469b-8f07-a3bd4dd15452/Interior%20China.png",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://uchile.cl/noticias/247900/china-y-el-giro-geopolitico-del-comercio-internacional&usg=AOvVaw27BQdqk6E-VU9TPtmSE2Sk",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/china-y-su-nuevo-papel-en-el-comercio-internacional-tras-la-omc-6adda006.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "ddfaa7ab-da28-4d3d-ad5f-715bf9a939c1",
       "slug": "a-tres-d-iacute-as-de-las-elecciones-en-espa-ntilde-a-candidatos--f9a939c1",
