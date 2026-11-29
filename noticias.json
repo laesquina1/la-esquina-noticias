@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:56.844Z",
-  "total": 16,
+  "actualizado": "2026-11-29T07:14:01.477Z",
+  "total": 17,
   "noticias": [
+    {
+      "id": "ddfaa7ab-da28-4d3d-ad5f-715bf9a939c1",
+      "slug": "a-tres-d-iacute-as-de-las-elecciones-en-espa-ntilde-a-candidatos--f9a939c1",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "A tres d&iacute;as de las elecciones en Espa&ntilde;a: Candidatos se enfrentaron en tenso &uacute;ltimo debate",
+      "resumen": "Tenso cara a cara entre los cuatro abanderados.",
+      "contenido": "Tenso cara a cara entre los cuatro abanderados.",
+      "imagen": "https://static.emol.cl/emol50/Fotos/2026/11/27/file_20261127005446.jpg",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.emol.com/noticias/Internacional/2026/11/27/1218336/espana-ultimo-debate-candidatos-elecciones.html&usg=AOvVaw3Mq6oAUTeso6KjCoQMD9Wm",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/a-tres-d-iacute-as-de-las-elecciones-en-espa-ntilde-a-candidatos--f9a939c1.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "179e55fc-a42d-4711-94a2-4c5dcb4a4567",
       "slug": "el-riesgo-electoral-y-la-incertidumbre-por-el-rumbo-son-las-princ-cb4a4567",
