@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LA ESQUINA, medio digital independiente de Tarapoto. Noticias locales, regionales, nacionales e internacionales.">
+  <meta name="theme-color" content="#101827">
+  <title>LA ESQUINA | Medio Digital</title>
+  <style>
+    :root {
+      --dark: #101827;
+      --darker: #0a101b;
+      --orange: #f28b24;
+      --white: #fff;
+      --muted: #aab3c1;
+      --line: #263244;
+      --surface: #172234;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #f4f5f7;
+      color: #182230;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      background: var(--darker);
+      color: #fff;
+      padding: 8px 5%;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+    }
+    header {
+      background: var(--dark);
+      color: #fff;
+      padding: 22px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .brand h1 {
+      font-size: clamp(28px, 4vw, 42px);
+      letter-spacing: 2px;
+      line-height: 1;
+    }
+    .brand h1 span { color: var(--orange); }
+    .brand p {
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 2px;
+      margin-top: 7px;
+    }
+    .header-label {
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+    nav {
+      background: #fff;
+      padding: 0 5%;
+      display: flex;
+      overflow-x: auto;
+      border-bottom: 3px solid var(--orange);
+    }
+    nav a {
+      padding: 15px 17px;
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: bold;
+    }
+    nav a:hover { color: #d76e0d; }
+    .container { width: 90%; max-width: 1200px; margin: 30px auto; }
+    .section-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 18px;
+      border-left: 5px solid var(--orange);
+      padding-left: 12px;
+    }
+    .section-heading h2 { font-size: 21px; }
+    .section-heading span { color: #758093; font-size: 12px; }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.7fr 1fr;
+      gap: 18px;
+      margin-bottom: 38px;
+    }
+    .hero-main, .hero-side {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 7px;
+      overflow: hidden;
+    }
+    .hero-main {
+      min-height: 340px;
+      display: flex;
+      align-items: end;
+      padding: 28px;
+      background: linear-gradient(transparent, #101827), #344257;
+    }
+    .hero-main h2 { font-size: clamp(23px, 3vw, 36px); }
+    .hero-side {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 25px;
+      background: var(--surface);
+    }
+    .hero-side p { color: var(--muted); margin-top: 10px; font-size: 14px; }
+    .tag {
+      display: inline-block;
+      background: var(--orange);
+      color: #101827;
+      padding: 4px 9px;
+      font-size: 10px;
+      font-weight: bold;
+      margin-bottom: 13px;
+      border-radius: 2px;
+    }
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .news-card {
+      background: #fff;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid #e5e7eb;
+      transition: transform .2s;
+    }
+    .news-card:hover { transform: translateY(-3px); }
+    .news-image {
+      width: 100%;
+      height: 185px;
+      background: #dce1e8;
+      object-fit: cover;
+      display: block;
+    }
+    .news-content { padding: 17px; }
+    .news-content .category {
+      color: #d87816;
+      font-size: 10px;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .news-content h3 { font-size: 17px; margin: 7px 0; line-height: 1.35; }
+    .news-content p { font-size: 13px; color: #687386; }
+    .news-content time { font-size: 11px; color: #929baa; display: block; margin-top: 12px; }
+    .empty {
+      grid-column: 1 / -1;
+      padding: 45px 20px;
+      text-align: center;
+      background: white;
+      border-radius: 7px;
+      color: #758093;
+    }
+    .empty strong { color: var(--dark); display: block; font-size: 18px; margin-bottom: 7px; }
+    .loading { text-align: center; padding: 35px; color: #758093; }
+    .search {
+      width: 100%;
+      max-width: 320px;
+      padding: 11px 14px;
+      border: 1px solid #d8dce3;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    .tools { display: flex; gap: 12px; margin-bottom: 20px; flex-wrap: wrap; }
+    footer {
+      background: var(--dark);
+      color: #fff;
+      padding: 35px 5%;
+      margin-top: 55px;
+      text-align: center;
+    }
+    footer p { color: var(--muted); font-size: 12px; margin-top: 9px; }
+    @media(max-width: 750px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-main { min-height: 260px; }
+      .news-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .news-image { height: 135px; }
+      .news-content { padding: 12px; }
+      .news-content h3 { font-size: 15px; }
+      header { align-items: flex-start; flex-direction: column; }
+    }
+    @media(max-width: 450px) {
+      .news-grid { grid-template-columns: 1fr; }
+      .news-image { height: 190px; }
+      .topbar { font-size: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <span>TARAPOTO – SAN MARTÍN – PERÚ</span>
+    <span>INFORMACIÓN QUE NOS CONECTA</span>
+  </div>
+
+  <header>
+    <div class="brand">
+      <h1>LA <span>ESQUINA</span></h1>
+      <p>MEDIO DIGITAL INDEPENDIENTE</p>
+    </div>
+    <div class="header-label">NOTICIAS · ACTUALIDAD · INFORMACIÓN</div>
+  </header>
+
+  <nav>
+    <a href="#inicio">INICIO</a>
+    <a href="#noticias">ÚLTIMAS NOTICIAS</a>
+    <a href="#noticias">TARAPOTO</a>
+    <a href="#noticias">SAN MARTÍN</a>
+    <a href="#noticias">PERÚ</a>
+    <a href="#noticias">INTERNACIONAL</a>
+    <a href="#noticias">DEPORTES</a>
+    <a href="#noticias">GAMING</a>
+  </nav>
+
+  <main class="container" id="inicio">
+    <section class="hero">
+      <div class="hero-main">
+        <div>
+          <span class="tag">LA ESQUINA</span>
+          <h2>Las noticias que importan, cerca de ti.</h2>
+          <p>Información de Tarapoto, San Martín y el mundo.</p>
+        </div>
+      </div>
+      <div class="hero-side">
+        <span class="tag">NUESTRO COMPROMISO</span>
+        <h2>Informar con responsabilidad.</h2>
+        <p>Somos un medio digital independiente. Acercamos la actualidad a nuestra comunidad con información clara y directa.</p>
+      </div>
+    </section>
+
+    <section id="noticias">
+      <div class="section-heading">
+        <h2>Últimas noticias</h2>
+        <span id="news-count">Actualidad</span>
+      </div>
+      <div class="tools">
+        <input class="search" type="search" id="search" placeholder="Buscar noticias...">
+      </div>
+      <div id="news-list" class="news-grid">
+        <div class="loading">Preparando nuestro portal de noticias...</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>LA <span style="color:var(--orange)">ESQUINA</span></h2>
+    <p>Medio Digital Independiente</p>
+    <p>Tarapoto – San Martín – Perú</p>
+    <p>© <span id="year"></span> LA ESQUINA. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // La conexión con Google Sheets se integrará en el siguiente paso.
+    const noticias = [];
+
+    const lista = document.getElementById("news-list");
+    const buscador = document.getElementById("search");
+
+    function mostrarNoticias(filtro = "") {
+      const filtradas = noticias.filter(n =>
+        (n.titular || "").toLowerCase().includes(filtro.toLowerCase()) ||
+        (n.resumen || "").toLowerCase().includes(filtro.toLowerCase())
+      );
+
+      document.getElementById("news-count").textContent =
+        filtradas.length + " noticias";
+
+      if (!filtradas.length) {
+        lista.innerHTML = `
+          <div class="empty">
+            <strong>Próximamente, nuestras noticias.</strong>
+            Estamos preparando la conexión con el sistema informativo de LA ESQUINA.
+          </div>`;
+        return;
+      }
+
+      lista.innerHTML = filtradas.map(n => `
+        <article class="news-card">
+          ${n.imagen ? `<img class="news-image" src="${n.imagen}" alt="" loading="lazy">` : ""}
+          <div class="news-content">
+            <span class="category">${n.categoria || "Actualidad"}</span>
+            <h3>${n.titular || ""}</h3>
+            <p>${n.resumen || ""}</p>
+            <time>${n.fecha || ""}</time>
+            ${n.enlace ? `<p><a href="${n.enlace}" target="_blank" rel="noopener">Leer fuente original</a></p>` : ""}
+          </div>
+        </article>
+      `).join("");
+    }
+
+    buscador.addEventListener("input", e => mostrarNoticias(e.target.value));
+    mostrarNoticias();
+  </script>
+</body>
+</html>
