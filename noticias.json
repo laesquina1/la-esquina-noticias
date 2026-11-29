@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:25.842Z",
-  "total": 10,
+  "actualizado": "2026-11-29T07:13:31.381Z",
+  "total": 11,
   "noticias": [
+    {
+      "id": "d06a60c9-372c-4735-8f2c-2b6887d75654",
+      "slug": "el-corredor-seco-de-america-central-se-incluyo-en-la-lista-de-foc-87d75654",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "El Corredor Seco de América Central se incluyó en la lista de focos de hambre por El Niño",
+      "resumen": "La ONU ha señalado que el Corredor Seco de América Central, una región vulnerable, se ha añadido a la lista de focos de hambre provocados por El Niño.",
+      "contenido": "La ONU ha señalado que el Corredor Seco de América Central, una región vulnerable, se ha añadido a la lista de focos de hambre provocados por El Niño.",
+      "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-03-2026_WFP_Haiti-03.jpg/image770x420cropped.jpg",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://news.un.org/es/story/2026/11/1542219&usg=AOvVaw3g_8j76KMI1SAUjo0uX5dD",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/el-corredor-seco-de-america-central-se-incluyo-en-la-lista-de-foc-87d75654.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "d080d502-5988-4a66-baa7-9cefadf3e77d",
       "slug": "tvper-xfa-noticias-adf3e77d",
