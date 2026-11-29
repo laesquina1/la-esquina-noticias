@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:30.723Z",
-  "total": 23,
+  "actualizado": "2026-11-29T07:14:36.276Z",
+  "total": 24,
   "noticias": [
+    {
+      "id": "e0597a76-e546-47ee-a489-689345501e9c",
+      "slug": "jurado-nacional-de-elecciones-45501e9c",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Jurado Nacional de Elecciones",
+      "resumen": "Con la finalidad de agilizar la atención de los trámites administrativos, la Escuela Electoral y de Gobernabilidad (ESEG) informa que, a partir del 1 ...",
+      "contenido": "Con la finalidad de agilizar la atención de los trámites administrativos, la Escuela Electoral y de Gobernabilidad (ESEG) informa que, a partir del 1 ...",
+      "imagen": "https://drive.google.com/uc?export=download&id=10-TZuuEnJgkwFUuHHlFLVW6JB3a59IAw",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://portal.jne.gob.pe/portal/Pagina/Nota/22123&usg=AOvVaw0U_gebUlrx0RF2kVTlo6lY",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/jurado-nacional-de-elecciones-45501e9c.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "16f7b90b-5709-419d-bba2-b97297215fe0",
       "slug": "santiago-abascal-claro-sobre-la-organizacion-del-mundial-2030-con-97215fe0",
