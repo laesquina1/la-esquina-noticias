@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:36.276Z",
-  "total": 24,
+  "actualizado": "2026-11-29T07:14:40.417Z",
+  "total": 25,
   "noticias": [
+    {
+      "id": "1a1e370c-79a4-4682-8d21-590d9b3df281",
+      "slug": "tras-elecciones-en-eu-division-entre-los-republicanos-pone-bajo-l-9b3df281",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Tras elecciones en EU, división entre los republicanos pone bajo la lupa los aranceles de Trump",
+      "resumen": "El hecho de que los republicanos realmente se desmarquen de Trump en materia de aranceles podría indicar si las derrotas electorales y la condición de gobernante saliente del mandatario sacuden lo que ha sido una lealtad casi incondicional hacia él.",
+      "contenido": "El hecho de que los republicanos realmente se desmarquen de Trump en materia de aranceles podría indicar si las derrotas electorales y la condición de gobernante saliente del mandatario sacuden lo que ha sido una lealtad casi incondicional hacia él.",
+      "imagen": "https://assets.proceso.com.mx/social/384446-e3a4b254f5.jpg",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.proceso.com.mx/internacional/2026/11/27/tras-elecciones-en-eu-division-entre-los-republicanos-pone-bajo-la-lupa-los-aranceles-de-trump-384446.html&usg=AOvVaw19e_u80nzRnNjx9Tz-naSs",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/tras-elecciones-en-eu-division-entre-los-republicanos-pone-bajo-l-9b3df281.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "e0597a76-e546-47ee-a489-689345501e9c",
       "slug": "jurado-nacional-de-elecciones-45501e9c",
