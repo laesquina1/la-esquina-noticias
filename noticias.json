@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:41.141Z",
-  "total": 13,
+  "actualizado": "2026-11-29T07:13:46.284Z",
+  "total": 14,
   "noticias": [
+    {
+      "id": "a65063bd-b7ae-4198-b74b-9b70f96036e7",
+      "slug": "feijoo-sigue-como-favorito-segun-cuotas-de-bwin-tras-debate-final-f96036e7",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Feijóo sigue como favorito según cuotas de Bwin tras debate final",
+      "resumen": "Las cuotas de la plataforma Bwin muestran que Feijóo mantiene su posición como favorito para ganar las elecciones, aunque los resultados oficiales determinarán el futuro político.",
+      "contenido": "Las cuotas de la plataforma Bwin muestran que Feijóo mantiene su posición como favorito para ganar las elecciones, aunque los resultados oficiales determinarán el futuro político.",
+      "imagen": "https://objetos-xlk.estaticos-marca.com/files/article_main_microformat/uploads/2026/11/27/6b093a1aed0b1.jpeg",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.marca.com/apuestas-deportivas/predicciones/2026/11/27/debate-final-sigue-feijoo-siendo-favorito-ganar-elecciones.html&usg=AOvVaw0oKc5pYLp5AhzVI0ubzzeI",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/feijoo-sigue-como-favorito-segun-cuotas-de-bwin-tras-debate-final-f96036e7.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "031a2bf0-7f27-4061-a7f2-113f0a4ef275",
       "slug": "espana-enfrenta-el-cierre-de-campana-fracturada-en-dos-bloques-tr-0a4ef275",
