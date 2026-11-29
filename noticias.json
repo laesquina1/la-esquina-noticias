@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:15.079Z",
-  "total": 8,
+  "actualizado": "2026-11-29T07:13:20.945Z",
+  "total": 9,
   "noticias": [
+    {
+      "id": "cfd15ab6-5e86-40df-be24-ac16ad76f243",
+      "slug": "onu-insta-a-costa-rica-a-reconsiderar-la-denegacion-de-entrada-a--ad76f243",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "ONU insta a Costa Rica a \"reconsiderar\" la denegación de entrada a la relatora para los palestinos",
+      "resumen": "Francesca Albanese, relatora de la ONU sobre los derechos humanos en los territorios palestinos, fue expulsada el jueves por Costa Rica, que la acusa de tener vínculos con actos terroristas. Esta decisión,…",
+      "contenido": "Francesca Albanese, relatora de la ONU sobre los derechos humanos en los territorios palestinos, fue expulsada el jueves por Costa Rica, que la acusa de tener vínculos con actos terroristas. Esta decisión,…",
+      "imagen": "https://s.rfi.fr/media/display/1b759b2e-ea5e-11f1-91d7-81bc2b1dcd65/w:1280/p:16x9/AP26295155781990.jpg",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.rfi.fr/es/am%25C3%25A9ricas/20261127-onu-insta-a-costa-rica-a-reconsiderar-la-denegaci%25C3%25B3n-de-entrada-a-la-relatora-para-los-palestinos&usg=AOvVaw0ReEg-6kbzUPdl4N4S73AL",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/onu-insta-a-costa-rica-a-reconsiderar-la-denegacion-de-entrada-a--ad76f243.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "09d238b5-1c6e-449b-b491-e50e3055b1c8",
       "slug": "quien-gano-el-debate-a-cuatro-los-expertos-lo-analizan-me-sorpren-3055b1c8",
