@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:12:36.915Z",
-  "total": 1,
+  "actualizado": "2026-11-29T07:12:41.366Z",
+  "total": 2,
   "noticias": [
+    {
+      "id": "cecf4e49-caa6-474b-b33b-6cdb5c08474d",
+      "slug": "operativo-de-la-fiscalia-de-prevencion-del-delito-en-morales-tara-5c08474d",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Local",
+      "titular": "Operativo de la Fiscalía de Prevención del Delito en Morales, Tarapoto",
+      "resumen": "La Fiscalía de Prevención del Delito y fuerzas de seguridad llevaron a cabo un operativo integrado en sectores vulnerables de Morales, Tarapoto y La Banda de Shilcayo, con el objetivo de fortalecer la seguridad ciudadana.",
+      "contenido": "La Fiscalía de Prevención del Delito y fuerzas de seguridad llevaron a cabo un operativo integrado en sectores vulnerables de Morales, Tarapoto y La Banda de Shilcayo, con el objetivo de fortalecer la seguridad ciudadana.",
+      "imagen": "https://www.televisiontarapoto.pe/wp-content/uploads/2026/11/morales-con-presencia-de-fiscalia-de-prevencion-del-delito-realizan-operativo-in.webp",
+      "fuente": "Google Alert - Tarapoto OR Morales OR Banda de Shilcayo noticias",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmZlMGU4NjEwODRjMTMxMDY6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.televisiontarapoto.pe/morales-con-presencia-de-fiscalia-de-prevencion-del-delito-realizan-operativo-integrado-en-sectores-vulnerables/&usg=AOvVaw0a9WIfu3b0fGB90RL6R45I",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/operativo-de-la-fiscalia-de-prevencion-del-delito-en-morales-tara-5c08474d.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "8a99fdb3-1a23-4807-9dc5-370aec830c1b",
       "slug": "tarapoto-ambientalista-cuestiona-autorizacion-del-sernanp-para-in-ec830c1b",
