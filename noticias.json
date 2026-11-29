@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:06.824Z",
-  "total": 18,
+  "actualizado": "2026-11-29T07:14:11.057Z",
+  "total": 19,
   "noticias": [
+    {
+      "id": "ff5c6a63-890c-47d7-86a0-623696d2f8c8",
+      "slug": "trump-jugo-al-ajedrez-china-al-go-y-cambio-el-tablero-mundial-96d2f8c8",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Trump jugó al ajedrez; China, al Go y cambió el tablero mundial",
+      "resumen": "La declaración en Shenzhen y los elogios de Trump a la infraestructura china permiten entender cómo Beijing acumuló capacidades productivas y posiciones diplomáticas mientras Washington privilegiaba guerras, sanciones y bloqueos tecnológicos.",
+      "contenido": "La declaración en Shenzhen y los elogios de Trump a la infraestructura china permiten entender cómo Beijing acumuló capacidades productivas y posiciones diplomáticas mientras Washington privilegiaba guerras, sanciones y bloqueos tecnológicos.",
+      "imagen": "https://media.perfil.com/prod/images/hero/358face416de-proyecto-nuevo-2026-11-19t131140682.webp",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.perfil.com/opinion/trump-jugo-al-ajedrez-china-al-go-y-cambio-el-tablero-mundial-a0LhU7U27YO4&usg=AOvVaw3c1hPZRzJruSHnNBTFoczk",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/trump-jugo-al-ajedrez-china-al-go-y-cambio-el-tablero-mundial-96d2f8c8.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "4fc43a07-c7ab-4ad1-9bd6-59916adda006",
       "slug": "china-y-su-nuevo-papel-en-el-comercio-internacional-tras-la-omc-6adda006",
