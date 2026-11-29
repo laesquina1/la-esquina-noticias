@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:13:46.284Z",
-  "total": 14,
+  "actualizado": "2026-11-29T07:13:51.659Z",
+  "total": 15,
   "noticias": [
+    {
+      "id": "fd239e4b-ed25-4b51-a814-a4648615d6a6",
+      "slug": "milei-recupera-oxigeno-politico-en-el-congreso-tras-una-semana-de-8615d6a6",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Milei recupera oxígeno político en el Congreso tras una semana de turbulencias económicas",
+      "resumen": "El Gobierno encadena tres triunfos legislativos tras hacer concesiones a la oposición",
+      "contenido": "El Gobierno encadena tres triunfos legislativos tras hacer concesiones a la oposición",
+      "imagen": "https://imagenes.elpais.com/resizer/v2/POPVFMVHSJINVFAUHZFM6RG2WA.jpg?auth=003e86160a8f364925d2589fd2e3f05310e1241dbcaa49d0f8f15a224bae7f7e&width=1200",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://elpais.com/argentina/2026-11-27/milei-recupera-oxigeno-politico-en-el-congreso-tras-una-semana-de-turbulencias-economicas.html&usg=AOvVaw1pemxYYlCMsyzpNiGpI9p4",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/milei-recupera-oxigeno-politico-en-el-congreso-tras-una-semana-de-8615d6a6.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "a65063bd-b7ae-4198-b74b-9b70f96036e7",
       "slug": "feijoo-sigue-como-favorito-segun-cuotas-de-bwin-tras-debate-final-f96036e7",
