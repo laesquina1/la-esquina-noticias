@@ -1,5 +1,21 @@
 {
-  "actualizado": null,
-  "total": 0,
-  "noticias": []
+  "actualizado": "2026-11-29T07:12:36.915Z",
+  "total": 1,
+  "noticias": [
+    {
+      "id": "8a99fdb3-1a23-4807-9dc5-370aec830c1b",
+      "slug": "tarapoto-ambientalista-cuestiona-autorizacion-del-sernanp-para-in-ec830c1b",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Local",
+      "titular": "Tarapoto: Ambientalista cuestiona autorización del SERNANP para instalar tuberías en Cordillera Escalera - Televisión Tarapoto",
+      "resumen": "El ambientalista Iván Rojas García denunció que el Servicio Nacional de Áreas Naturales Protegidas por el Estado (SERNANP) habría otorgado una autorización para instalar nueve kilómetros de tuberías dentro de la Cordillera Escalera, como parte de un proyecto para abastecer de agua a 13 asociaciones de viviendas.",
+      "contenido": "El ambientalista Iván Rojas García denunció que el Servicio Nacional de Áreas Naturales Protegidas por el Estado (SERNANP) habría otorgado una autorización para instalar nueve kilómetros de tuberías dentro de la Cordillera Escalera, como parte de un proyecto para abastecer de agua a 13 asociaciones de viviendas.",
+      "imagen": "https://www.televisiontarapoto.pe/wp-content/uploads/2026/11/tarapoto-ambientalista-cuestiona-autorizacion-del-sernanp-para-instalar-tuberias.webp",
+      "fuente": "Google Alert - Tarapoto OR Morales OR Banda de Shilcayo noticias",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmZlMGU4NjEwODRjMTMxMDY6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.televisiontarapoto.pe/tarapoto-ambientalista-cuestiona-autorizacion-del-sernanp-para-instalar-tuberias-en-cordillera-escalera/&usg=AOvVaw0NS-aaEBmU9zgY2HgHU7jW",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/tarapoto-ambientalista-cuestiona-autorizacion-del-sernanp-para-in-ec830c1b.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    }
+  ]
 }
