@@ -1,7 +1,22 @@
 {
-  "actualizado": "2026-11-29T07:14:24.892Z",
-  "total": 22,
+  "actualizado": "2026-11-29T07:14:30.723Z",
+  "total": 23,
   "noticias": [
+    {
+      "id": "16f7b90b-5709-419d-bba2-b97297215fe0",
+      "slug": "santiago-abascal-claro-sobre-la-organizacion-del-mundial-2030-con-97215fe0",
+      "fecha": "2026-11-28 18:25",
+      "categoria": "Nacional",
+      "titular": "Santiago Abascal, claro sobre la organización del Mundial 2030 con Marruecos: «España no puede colaborar mientras Ceuta esté invadida»",
+      "resumen": "El líder de Vox ha cuestionado que nuestro país acoja la final del próximo torneo internacional si Rabat sigue en la organización",
+      "contenido": "El líder de Vox ha cuestionado que nuestro país acoja la final del próximo torneo internacional si Rabat sigue en la organización",
+      "imagen": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/11/27/abascal-marruecos-kSvH--1200x630@diario_abc.jpg",
+      "fuente": "Google Alert - noticias internacionales OR conflictos OR elecciones OR economía mundial",
+      "enlaceOriginal": "https://google.com/url?cd=CAIyGmFjM2ZjMmJhNDYzNmRmYjM6Y29tOmVzOlVT&ct=ga&rct=j&sa=t&url=https://www.abc.es/espana/santiago-abascal-claro-sobre-organizacion-mundial-2030-20261127124240-nt.html&usg=AOvVaw1zJyFCe8elrbsigsRYcCd0",
+      "urlWeb": "https://laesquina1.github.io/la-esquina-noticias/noticias/santiago-abascal-claro-sobre-la-organizacion-del-mundial-2030-con-97215fe0.html",
+      "estado": "PUBLICADA_WEB",
+      "urlFacebook": ""
+    },
     {
       "id": "61861ffa-963a-42eb-89fc-336ceecb6d65",
       "slug": "la-ue-e-indonesia-aceleran-su-pacto-ante-los-aranceles-de-ee-uu-eecb6d65",
